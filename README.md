@@ -4,11 +4,18 @@ Two deliberately separate tracks.
 
 ## 1. Theory reference (start here)
 
-[`report/urca_physics_comparison.html`](report/urca_physics_comparison.html) — a self-contained, EOS-independent comparison of the physical ingredients of the original papers: Friman & Maxwell (1979), Bottaro et al. (2024), Shternin et al. (2018), Alford et al. (2024), Sedrakian (2024) and Voskresensky (2001, with Voskresenskiĭ & Senatorov 1986). A grouped matrix links to expandable, source-checked explanations, a bibliography and a list of source checks; block F opens a subproject on chiral-EFT currents and in-medium pions. Open the file in any browser; no build step.
+[`report/urca_physics_comparison.html`](report/urca_physics_comparison.html) — a self-contained, EOS-independent comparison of the physical ingredients of the original papers: Friman & Maxwell (1979), Bottaro et al. (2024), Shternin et al. (2018), Alford et al. (2024), Sedrakian (2024) and Voskresensky (2001, with Voskresenskiĭ & Senatorov 1986). The [main matrix](report/urca_physics_comparison.html#matrix) compares four aspects of each calculation:
+
+1. Nuclear Hamiltonian or Lagrangian and reference state.
+2. Quasiparticle spectrum and self-energy Σ, including Landau and Dirac masses, mean fields, residues and widths.
+3. NN scattering amplitude T/G and correlations.
+4. Weak vertex Γ<sub>W</sub>, collective modes and dressed pion propagator D<sub>π</sub>.
+
+The [reference-state discussion](report/urca_physics_comparison.html#nuclear-reference) distinguishes the general formalism from the published implementation. Expandable paper notes, kinematic and audit summaries, the pion and chiral-current outlook, and the bibliography are included. Open the downloaded HTML in a browser to read it offline.
 
 Supporting documents:
 
-* [`docs/THEORY_OPEN_QUESTIONS.md`](docs/THEORY_OPEN_QUESTIONS.md) — open-issue register (Q1: unsoftened intermediate-state currents; Q4: β<sub>n</sub> = 0.68 and its overlap with ρ exchange).
+* [`docs/THEORY_OPEN_QUESTIONS.md`](docs/THEORY_OPEN_QUESTIONS.md) — open-issue register (Q1: unsoftened intermediate-state currents, Q2–Q3: consistency and overlap, Q4: β<sub>n</sub> = 0.68 and its overlap with ρ exchange).
 * [`docs/REFERENCES.md`](docs/REFERENCES.md) — references with DOIs and arXiv links.
 * [`docs/VERIFICATION_LOG.md`](docs/VERIFICATION_LOG.md) — record of primary-source checks.
 

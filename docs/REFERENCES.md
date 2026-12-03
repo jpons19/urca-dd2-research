@@ -1,6 +1,6 @@
 # References and primary-source index
 
-For theoretical differences among original papers, the master self-contained comparison is [`report/urca_physics_comparison.html`](../report/urca_physics_comparison.html). It is **EOS-independent**. Paper-specific source claims should be checked against the primary works and pinpointed to pages/equations; unverified references remain explicitly flagged. Implementation-specific numerical methods belong in [`NUMERICS.md`](NUMERICS.md), not in that comparative HTML.
+For theoretical differences among original papers, the master self-contained comparison is [`report/urca_physics_comparison.html`](../report/urca_physics_comparison.html). It is **EOS-independent**. The [reference-state discussion](../report/urca_physics_comparison.html#nuclear-reference) locates the nuclear reference, quasiparticle self-energy, scattering kernel and weak/collective response within the six primary sources. Paper-specific source claims should be checked against the primary works and pinpointed to pages/equations; unverified references remain explicitly flagged. Implementation-specific numerical methods belong in [`NUMERICS.md`](NUMERICS.md), not in that comparative HTML.
 
 
 1. B. L. Friman and O. V. Maxwell, “Neutrino Emissivities of Neutron Stars,” *Astrophysical Journal* **232** (1979), 541–557; [original NASA ADS scan](https://adsabs.harvard.edu/pdf/1979ApJ...232..541F). Historical FOPE / NSCool baseline.

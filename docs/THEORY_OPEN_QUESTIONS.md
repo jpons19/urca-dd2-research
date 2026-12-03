@@ -35,9 +35,13 @@ Keep kinematics, effective masses, isospin/spin algebra and weak-current constra
 
 Born OPE+ρ+Landau (Bottaro), Argonne v18 plus Urbana IX BHF G-matrix (Shternin), and collision widths inferred from Paris-potential or phenomenological cross sections (Alford/Sedrakian) are different nuclear inputs. Their matrix elements and renormalization factors cannot be transferred as universal multipliers. Need an internally matched interaction and weak vertex; appropriate half-on-shell dependence where relevant.
 
+The [reference-state discussion](../report/urca_physics_comparison.html#nuclear-reference) gives four checkpoints for such a comparison: what enters the nuclear reference; what is represented in Σ (dispersion, Z and width); which NN channels are resummed or parametrized; and how Γ_W and D_π are treated. Shternin matches the BHF mean field and the scattering input within the quasiparticle calculation. Alford combines RMF real fields with an independently estimated collision width. Sedrakian folds the residue into the phase-space mass and estimates the proton width from cross sections. Voskresensky includes collective pion and vertex dressing in the MMU estimate and treats finite nucleon widths in the broader formalism. Each case leaves separate questions about matching the full self-energy, collision kernel and weak vertex.
+
 ## Q3 — Finite widths, direct-Urca crossover and diagram overlap
 
 Alford and Sedrakian recover a smooth charged-current response in their spectral approximations. This does not imply they reproduce every modified-Urca exchange/interference current. Voskresensky Sec. 4 warns that dressed one-loop self-energy cuts and explicit reaction cuts may overlap. Need a consistent self-energy/vertex expansion and no double counting when comparing MU, MMU and DU near the threshold. Distinguish **reaction rates** from **emissivities**.
+
+A proton high-momentum occupation is obtained from the occupied spectral integral, n_p(p) = ∫dω f(ω) A_p(ω,p)/(2π). For the Sedrakian prescription, how much of a microscopic SRC occupation is reproduced by the chosen width and pole input remains a separate check from whether the response is smooth at the DU threshold. A matched comparison should use the same real dispersion and account for the contributions of collision cuts and vertex terms before any sum of rates is attempted.
 
 ## Q4 — FM79 historical beta=0.68 and rho exchange
 

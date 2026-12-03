@@ -2,6 +2,14 @@
 
 Record of primary-source checks behind the theory reference and of input checks for the numerical track. Earlier single-EOS DD2 regeneration records were removed with that pipeline (see git history before commit ba91fca).
 
+## Reference-state comparison — 3 December 2026
+
+- FM79 [ADS scan](https://adsabs.harvard.edu/pdf/1979ApJ...232..541F), Sec. II, printed p. 543 (PDF p. 3), specifies the assumed neutron and proton mass ratios. [Bottaro v2](https://arxiv.org/html/2406.18640v2), Sec. 2 and Figs. 5–7, distinguish Landau-mass phase-space formulas from the use of bare masses in the displayed comparisons.
+- [Shternin](https://arxiv.org/html/1807.06569), Sec. 2.2, Eqs. (10)–(11) and Fig. 2, ties the BHF spectrum to the G-matrix and distinguishes scattering and virtual-propagator effects.
+- [Alford](https://arxiv.org/html/2406.13717), Eq. (6) and Sec. III, supplies the scalar mass width, vector shift, IUF reference and separate Paris-potential width input. [Sedrakian v3](https://arxiv.org/html/2406.16183v3), Eqs. (9)–(11) and (17), supplies the spectral prescription, residue convention and collision input.
+- [Voskresensky](https://arxiv.org/pdf/astro-ph/0101514), printed pp. 3–4 (PDF pp. 3–4), Eq. (25) (printed and PDF p. 17) and Sec. 4, distinguishes the quasiparticle estimate from the general finite-width framework.
+- The [new HTML section](../report/urca_physics_comparison.html#nuclear-reference) marks the Hamiltonian partition and self-energy identities as explanatory. The size of unsoftened intermediate-state currents, quantitative matching of width and vertex diagrams, and the microscopic spectral occupation remain open theory questions.
+
 ## Primary-source verification — 27 November 2026
 
 FM79 (ApJ 232, 541) checked page by page against the NASA ADS scan (not stored in the repository):
